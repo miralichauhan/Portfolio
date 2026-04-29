@@ -179,15 +179,11 @@ export default function Hero() {
 
                         {/* Profile image box */}
                         <div className="relative">
-                            <div className="w-64 h-64 lg:w-72 lg:h-72 rounded-2xl border-2 border-slate-700 bg-slate-800 overflow-hidden flex items-center justify-center">
+                            <div className="w-64 h-64 lg:w-72 lg:h-65 rounded-2xl border-2 border-slate-700 bg-slate-800 overflow-hidden flex items-center justify-center">
                                 {/* Replace this div with your <img> tag */}
                                 <div className="flex flex-col items-center gap-3 text-slate-500">
-                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className="w-16 h-16 opacity-30">
-                                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
-                                        <circle cx="12" cy="7" r="4" />
-                                    </svg>
                                     <span className="text-xs text-slate-600">
-                                        Add your photo
+                                       <img src="profile_photo.png" alt="avatar"  />
                                     </span>
                                 </div>
                             </div>
